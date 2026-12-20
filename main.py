@@ -1,6 +1,6 @@
 import os
 
-LINE = "hi. you left 4 minutes ago. i ate a shoe, forgave you, and now i'm starving. bring chicken. ps. your pillow is mine now. pps. hurry."
+LINE = "hi. you left 4 minutes ago. i ate a shoe, forgave you, and now i'm starving. bring chicken. ps. your pillow is mine. pps. hurry again. i love you."
 
 MAX_CHARS = 160
 
